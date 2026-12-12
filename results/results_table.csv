@@ -1,1 +1,4 @@
 row_id,week,method,dataset,split,macro_f1,accuracy,train_time_s,inference_latency_ms,peak_memory_mb,labeled_examples_used,explainability,notes
+1,2,Majority,MASSIVE-RU,test,0.0021750776813457624,0.06980742778541953,0.005475100013427436,,,11630,trivial,majority baseline
+2,2,Rules,MASSIVE-RU,test,0.08869706967028071,0.16987620357634112,0.0,,,11630,high,">=8 hand-written rules, train only"
+3,2,TF-IDF + LogReg,MASSIVE-RU,test,0.6933439746567227,0.7596286107290234,8.913979499979177,,,11630,medium,weights=549900
