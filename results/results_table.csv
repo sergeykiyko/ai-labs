@@ -1,4 +1,7 @@
 row_id,week,method,dataset,split,macro_f1,accuracy,train_time_s,inference_latency_ms,peak_memory_mb,labeled_examples_used,explainability,notes
-1,2,Majority,MASSIVE-RU,test,0.0021750776813457624,0.06980742778541953,0.005475100013427436,,,11630,trivial,majority baseline
-2,2,Rules,MASSIVE-RU,test,0.08869706967028071,0.16987620357634112,0.0,,,11630,high,">=8 hand-written rules, train only"
-3,2,TF-IDF + LogReg,MASSIVE-RU,test,0.6933439746567227,0.7596286107290234,8.913979499979177,,,11630,medium,weights=549900
+1,2,Majority,MASSIVE-RU,validation,0.0021750776813457624,0.06980742778541953,0.005475100013427436,,,11630,trivial,majority baseline
+2,2,Rules,MASSIVE-RU,validation,0.08869706967028071,0.16987620357634112,0.0,,,11630,high,">=8 hand-written rules, train only"
+3,2,TF-IDF + LogReg,MASSIVE-RU,validation,0.6933439746567227,0.7596286107290234,8.913979499979177,,,11630,medium,weights=549900
+4,3,TF-IDF + LogReg (balanced),MASSIVE-RU,validation,0.7365749806958107,0.7661623108665749,4.592115599999943,,,11630,medium,class_weight=balanced
+5,3,Naive Bayes (TF-IDF),MASSIVE-RU,validation,0.4596086457922969,0.610041265474553,0.06829480000033072,,,11630,medium,MultinomialNB on tfidf
+6,3,Linear SVM,MASSIVE-RU,validation,0.7944499558032304,0.8191196698762035,1.231414500000028,,,11630,medium,"LinearSVC, no predict_proba"

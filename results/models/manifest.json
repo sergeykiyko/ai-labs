@@ -1,0 +1,49 @@
+{
+    "experiment": "Laboratory 5",
+    "created_at": "2026-12-16T23:19:43.939741+00:00",
+    "dataset": "MASSIVE-RU",
+    "seed": 42,
+    "train_size": 11630,
+    "validation_size": 2908,
+    "classes_count": 60,
+    "features_count": 9165,
+    "dataset_sha256": "ec501a42dc53b18039e977da85252fd2f58370a50c86f78517e4a16394fd6e83",
+    "split_sha256": "273ee52201a6a4376fc1e554d1796794a7352fc2a85ce55df4f367af9020ecdc",
+    "versions": {
+        "sklearn": "1.9.1",
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "joblib": "1.6.0",
+        "python": "3.12.14"
+    },
+    "files": {
+        "majority.joblib": {
+            "sha256": "33902a788f38700f206834a987a1001e193a7de67191d6d603a278069089553d",
+            "size_bytes": 1394
+        },
+        "logreg.joblib": {
+            "sha256": "521a241848d6e043544fb5ab02bbd61209ab9ed5b5a3c15f9561f0a7bf645a9f",
+            "size_bytes": 4161987
+        },
+        "logreg_balanced.joblib": {
+            "sha256": "8c91ba1329f375ec2bf82b5d145bd7b7ace827e25020857f71534cf0888cf61b",
+            "size_bytes": 4161771
+        },
+        "naive_bayes.joblib": {
+            "sha256": "d941d1a2e8912445a9141a73b9e1669cc5ce7a8e8743a987b9ce4e6264b85395",
+            "size_bytes": 416929
+        },
+        "linear_svm.joblib": {
+            "sha256": "1a3c949381ea8d38c9ea499957ff7fe5de2dc1dab4cd8504d9943221e749da7c",
+            "size_bytes": 4218688
+        },
+        "vectorizer.joblib": {
+            "sha256": "a3214ee534ecfcd8a3bd4d6f5091f6a32d2b23ed05cffa83b3cdacfa1bc9a6e4",
+            "size_bytes": 96164
+        },
+        "rules.py": {
+            "sha256": "616b9e3a4c1177e1e26e13a6ce939a4d83d1afd94f3fd27de030ce2394b8bd30",
+            "size_bytes": 1637
+        }
+    }
+}
